@@ -14,6 +14,6 @@
 - evening class 
 - intro
 
-New-Item -Path ".\coding-practice\Day10.md" -ItemType File
+New-Item -Path ".\coding-practice\Day11.md" -ItemType File
 
-New-Item -Path ".\timings\Day10-05-Dec-2026.txt" -ItemType File
+New-Item -Path ".\timings\Day11-06-Dec-2026.txt" -ItemType File
